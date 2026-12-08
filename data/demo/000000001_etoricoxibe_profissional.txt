@@ -1,0 +1,4 @@
+EXEMPLO SINTÉTICO PARA TESTES DE SOFTWARE. NÃO É UMA BULA OFICIAL.
+6. INTERAÇÕES MEDICAMENTOSAS
+Etoricoxibe: a administração concomitante com carbonato de lítio aumenta os níveis plasmáticos de lítio e exige monitoramento.
+Este documento existe apenas para demonstrar rastreabilidade, extração e cache no modo dummy.

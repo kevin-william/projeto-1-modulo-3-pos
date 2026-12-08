@@ -1,0 +1,113 @@
+# ==============================================================================
+# Git Ignore - Projeto Bulas em Contexto (Módulo 3 - Agentes Cognitivos)
+# ==============================================================================
+
+# 1. Variáveis de ambiente, credenciais e chaves de API (NUNCA versionar segredos)
+.env
+.env.*
+!.env.example
+*.env
+.env/
+env/
+venv/
+.venv/
+.venv-repro/
+ENV/
+env.bak/
+venv.bak/
+
+# 2. Caches e bytecode Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# 3. Testes, cobertura e ferramentas de qualidade
+.pytest_cache/
+.coverage
+.coverage.*
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+.dmypy.json
+dmypy.json
+
+# 4. Bancos de dados locais, índices temporários e caches SQLite
+*.db
+*.sqlite
+*.sqlite3
+*.db-journal
+*.db-wal
+*.db-shm
+*.sqlite-journal
+*.sqlite-wal
+*.sqlite-shm
+*.sqlite3-journal
+*.sqlite3-wal
+*.sqlite3-shm
+
+# 5. Notebooks e relatórios dinâmicos
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# 6. Logs e arquivos temporários de execução
+*.log
+logs/
+temp/
+tmp/
+scratch/
+data/modelos/
+
+# 7. Arquivos de sistema operacional e editores (Windows / Linux / macOS)
+.DS_Store
+Thumbs.db
+ehthumbs.db
+desktop.ini
+$RECYCLE.BIN/
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# 8. Documentação Markdown auxiliar (manter apenas o README.md na raiz)
+*.md
+!/README.md
+
+# 9. Artefatos e dados gerados pela execução do projeto (manter apenas data/demo/)
+data/*
+!data/demo/
+txt_processado/
+output/
+pesquisas/
+work/
+
+# 10. Planejamento local, pacotes de entrega e ambientes virtuais
+plano-projeto.html
+previa-*.png
+projeto.txt
+release/
+.venv*/

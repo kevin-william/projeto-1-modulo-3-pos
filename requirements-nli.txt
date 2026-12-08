@@ -1,0 +1,4 @@
+# Instale além de requirements.txt para inferência NLI real local.
+torch==2.3.1
+transformers==4.41.2
+sentencepiece==0.2.1

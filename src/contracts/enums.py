@@ -1,0 +1,66 @@
+"""
+Enumerações padronizadas para os contratos do sistema de análise de interações de bulas.
+Parte da implementação da Etapa 00 (t00, t01, t03).
+"""
+
+from enum import Enum
+
+
+class StatusConsulta(str, Enum):
+    CONCLUIDA = "CONCLUIDA"
+    EM_PROCESSAMENTO = "EM_PROCESSAMENTO"
+    ERRO_TECNICO = "ERRO_TECNICO"
+    RECUSA_SEGURANCA = "RECUSA_SEGURANCA"
+
+
+class StatusVerificacaoPar(str, Enum):
+    INTERACAO_CONFIRMADA = "INTERACAO_CONFIRMADA"
+    RELATO_SEM_RELEVANCIA_CLINICA = "RELATO_SEM_RELEVANCIA_CLINICA"
+    AUSENCIA_DE_EVIDENCIA = "AUSENCIA_DE_EVIDENCIA"
+    INCONCLUSIVO = "INCONCLUSIVO"
+    EM_PROCESSAMENTO = "EM_PROCESSAMENTO"
+    ERRO_TECNICO = "ERRO_TECNICO"
+
+
+class MotivoInconclusivo(str, Enum):
+    FALTA_DE_EVIDENCIA_DOCUMENTAL = "FALTA_DE_EVIDENCIA_DOCUMENTAL"
+    DOCUMENTO_NAO_ENCONTRADO = "DOCUMENTO_NAO_ENCONTRADO"
+    DOCUMENTO_CORROMPIDO_OU_CURTO = "DOCUMENTO_CORROMPIDO_OU_CURTO"
+    AMBIGUIDADE_DE_IDENTIDADE = "AMBIGUIDADE_DE_IDENTIDADE"
+    PREPARO_PENDENTE = "PREPARO_PENDENTE"
+
+
+class DecisaoJevClasse(str, Enum):
+    RELEVANTE = "RELEVANTE"
+    INCERTO = "INCERTO"
+    IRRELEVANTE = "IRRELEVANTE"
+
+
+class StatusPreparo(str, Enum):
+    PENDENTE = "PENDENTE"
+    EM_ANDAMENTO = "EM_ANDAMENTO"
+    CONCLUIDO_VALIDO = "CONCLUIDO_VALIDO"
+    FALHA_TECNICA = "FALHA_TECNICA"
+
+
+StatusPreparoBula = StatusPreparo
+
+
+class ClassificacaoNLI(str, Enum):
+    SUSTENTADA = "SUSTENTADA"
+    CONTRADITA = "CONTRADITA"
+    NEUTRA = "NEUTRA"
+
+
+class SeveridadeInteracao(str, Enum):
+    GRAVE = "GRAVE"
+    MODERADA = "MODERADA"
+    LEVE = "LEVE"
+    DESCONHECIDA = "DESCONHECIDA"
+    NAO_APLICAVEL = "NAO_APLICAVEL"
+
+
+class TipoBula(str, Enum):
+    PACIENTE = "paciente"
+    PROFISSIONAL = "profissional"
+    OUTROS = "outros"
